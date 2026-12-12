@@ -401,5 +401,5 @@ LLM Sentinel is a personal portfolio project built to explore and implement the 
 
 ## Author
 
-**<Your Name>**
-[GitHub](https://github.com/<your-username>) | [LinkedIn](https://www.linkedin.com/in/<your-profile>)
+**Harshiv Desai**
+[GitHub](https://github.com/HarshivD) | [LinkedIn](https://www.linkedin.com/in/harshivdesai/)
